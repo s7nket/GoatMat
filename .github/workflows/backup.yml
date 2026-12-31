@@ -54,6 +54,7 @@ jobs:
         with:
           repository: ${{ vars.BACKUP_REPO }}
           token: ${{ secrets.BACKUP_REPO_TOKEN }}
+          ref: main
           path: backups
 
       - name: Install a matching pg_dump
